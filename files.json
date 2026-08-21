@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-08-21T20:31:01",
+  "generated_at": "2026-08-21T20:41:06",
   "root": "data",
-  "total_folders": 5,
-  "total_files": 25,
-  "total_size": 11794896,
-  "total_size_human": "11.2 MB",
+  "total_folders": 4,
+  "total_files": 29,
+  "total_size": 11807344,
+  "total_size_human": "11.3 MB",
   "folders": [
     {
       "folder": "C and C++ Guide",
@@ -48,7 +48,7 @@
       ]
     },
     {
-      "folder": "Inventries",
+      "folder": "Inventories",
       "file_count": 3,
       "total_size": 14594,
       "total_size_human": "14.3 KB",
@@ -57,7 +57,7 @@
         {
           "name": "Idris Sheet.csv",
           "type": "csv",
-          "url": "data/Inventries/Idris Sheet.csv",
+          "url": "data/Inventories/Idris Sheet.csv",
           "size": 6775,
           "size_human": "6.6 KB",
           "updated": "2026-08-21T20:24:47"
@@ -65,7 +65,7 @@
         {
           "name": "Junaid Inventory.csv",
           "type": "csv",
-          "url": "data/Inventries/Junaid Inventory.csv",
+          "url": "data/Inventories/Junaid Inventory.csv",
           "size": 6819,
           "size_human": "6.7 KB",
           "updated": "2026-08-21T20:24:47"
@@ -73,7 +73,7 @@
         {
           "name": "Nivit Sheet.csv",
           "type": "csv",
-          "url": "data/Inventries/Nivit Sheet.csv",
+          "url": "data/Inventories/Nivit Sheet.csv",
           "size": 1000,
           "size_human": "1000 B",
           "updated": "2026-08-21T20:24:47"
@@ -82,11 +82,19 @@
     },
     {
       "folder": "Resources",
-      "file_count": 14,
-      "total_size": 12246,
-      "total_size_human": "12.0 KB",
-      "latest": "2026-08-21T20:24:47",
+      "file_count": 19,
+      "total_size": 27331,
+      "total_size_human": "26.7 KB",
+      "latest": "2026-08-21T20:37:36",
       "files": [
+        {
+          "name": "WSL_Commands.txt",
+          "type": "txt",
+          "url": "data/Resources/WSL_Commands.txt",
+          "size": 2637,
+          "size_human": "2.6 KB",
+          "updated": "2026-08-21T20:37:36"
+        },
         {
           "name": "cron_jobs.txt",
           "type": "txt",
@@ -198,11 +206,43 @@
           "size": 664,
           "size_human": "664 B",
           "updated": "2026-08-21T20:24:47"
+        },
+        {
+          "name": "windows_shortcuts.txt",
+          "type": "txt",
+          "url": "data/Resources/windows_shortcuts.txt",
+          "size": 2364,
+          "size_human": "2.3 KB",
+          "updated": "2026-08-21T20:16:06"
+        },
+        {
+          "name": "powerbank doc.txt",
+          "type": "txt",
+          "url": "data/Resources/powerbank doc.txt",
+          "size": 79,
+          "size_human": "79 B",
+          "updated": "2026-06-11T19:43:13"
+        },
+        {
+          "name": "github_limits.txt",
+          "type": "txt",
+          "url": "data/Resources/github_limits.txt",
+          "size": 3040,
+          "size_human": "3.0 KB",
+          "updated": "2026-06-04T01:48:06"
+        },
+        {
+          "name": "linux_guide.txt",
+          "type": "txt",
+          "url": "data/Resources/linux_guide.txt",
+          "size": 6965,
+          "size_human": "6.8 KB",
+          "updated": "2025-06-07T09:24:21"
         }
       ]
     },
     {
-      "folder": "Sandeep Sir Components",
+      "folder": "Sandeep Sir Inventory",
       "file_count": 3,
       "total_size": 11754142,
       "total_size_human": "11.2 MB",
@@ -211,7 +251,7 @@
         {
           "name": "IMG_20241226_171916.jpg",
           "type": "jpg",
-          "url": "data/Sandeep Sir Components/IMG_20241226_171916.jpg",
+          "url": "data/Sandeep Sir Inventory/IMG_20241226_171916.jpg",
           "size": 3662920,
           "size_human": "3.5 MB",
           "updated": "2026-08-21T20:24:47"
@@ -219,7 +259,7 @@
         {
           "name": "IMG_20241226_171919.jpg",
           "type": "jpg",
-          "url": "data/Sandeep Sir Components/IMG_20241226_171919.jpg",
+          "url": "data/Sandeep Sir Inventory/IMG_20241226_171919.jpg",
           "size": 4825535,
           "size_human": "4.6 MB",
           "updated": "2026-08-21T20:24:47"
@@ -227,26 +267,9 @@
         {
           "name": "IMG_20241226_171924.jpg",
           "type": "jpg",
-          "url": "data/Sandeep Sir Components/IMG_20241226_171924.jpg",
+          "url": "data/Sandeep Sir Inventory/IMG_20241226_171924.jpg",
           "size": 3265687,
           "size_human": "3.1 MB",
-          "updated": "2026-08-21T20:24:47"
-        }
-      ]
-    },
-    {
-      "folder": "WSL Commands",
-      "file_count": 1,
-      "total_size": 2637,
-      "total_size_human": "2.6 KB",
-      "latest": "2026-08-21T20:24:47",
-      "files": [
-        {
-          "name": "Commands.txt",
-          "type": "txt",
-          "url": "data/WSL Commands/Commands.txt",
-          "size": 2637,
-          "size_human": "2.6 KB",
           "updated": "2026-08-21T20:24:47"
         }
       ]

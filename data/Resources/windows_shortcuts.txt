@@ -1,0 +1,46 @@
+WINDOWS KEYBOARD SHORTCUTS REFERENCE GUIDE
+
+===============================================================================
+GENERAL & SYSTEM SHORTCUTS
+===============================================================================
+Win + E             : Open File Explorer
+Win + I             : Open Windows Settings
+Win + L             : Lock your PC or switch accounts
+Win + R             : Open the Run dialog box
+Win + S             : Open Windows Search
+Win + X             : Open the Quick Link secret start menu
+Ctrl + Shift + Esc  : Open Task Manager directly
+Alt + F4            : Close the active item or exit the active app
+
+===============================================================================
+WINDOW MANAGEMENT & SNAPPING
+===============================================================================
+Win + D             : Display and hide the desktop (Minimize/Restore all)
+Win + M             : Minimize all windows
+Win + Shift + M     : Restore minimized windows to the desktop
+Win + Home          : Minimize all except the active desktop window
+Win + Up Arrow      : Maximize the active window
+Win + Down Arrow    : Minimize the active window
+Win + Left Arrow    : Snap the active window to the left side of the screen
+Win + Right Arrow   : Snap the active window to the right side of the screen
+Alt + Tab           : Switch between open apps
+
+===============================================================================
+VIRTUAL DESKOS
+===============================================================================
+Win + Ctrl + D      : Add a new virtual desktop
+Win + Ctrl + Left   : Switch between virtual desktops on the left
+Win + Ctrl + Right  : Switch between virtual desktops on the right
+Win + Ctrl + F4     : Close the current virtual desktop you are using
+
+===============================================================================
+CLIPBOARD & SCREENSHOTS
+===============================================================================
+Win + V             : Open clipboard history
+Win + Shift + S     : Take a screenshot of a portion of your screen
+Print Screen        : Take a screenshot of your entire screen
+Ctrl + C            : Copy the selected item
+Ctrl + X            : Cut the selected item
+Ctrl + V            : Paste the copied item
+Ctrl + Z            : Undo an action
+Ctrl + Y            : Redo an action

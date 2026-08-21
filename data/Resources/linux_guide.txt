@@ -1,0 +1,386 @@
+👤 1. List All System Users
+This command lists all users defined in the system:
+
+bash
+Copy
+Edit
+cut -d: -f1 /etc/passwd
+
+🔐 3. Check Current User
+bash
+Copy
+Edit
+whoami
+
+👥 4. See Logged-In Users
+bash
+Copy
+Edit
+who
+
+✅ 1. Add a New User
+Use the following command:
+
+bash
+Copy
+Edit
+sudo adduser newusername
+It will:
+
+Create a home directory: /home/newusername
+
+Ask for a password
+
+Set default info (you can leave most of them blank)
+
+🔁 2. Switch to Another User
+You can switch users with:
+
+bash
+Copy
+Edit
+su - newusername
+You’ll be prompted to enter that user's password.
+
+If su doesn’t work due to no password being set, use:
+
+bash
+Copy
+Edit
+sudo -i -u newusername
+🔑 3. Set or Change a Password
+Set password for any user:
+
+bash
+Copy
+Edit
+sudo passwd username
+❌ 4. Delete a User
+To delete user and keep their home folder:
+
+bash
+Copy
+Edit
+sudo deluser username
+To delete user and also remove home directory:
+
+bash
+Copy
+Edit
+sudo deluser --remove-home username
+🏁 5. Set Default WSL User (on Windows side)
+If you want a newly created user to be the default user when WSL starts:
+
+For Ubuntu:
+In PowerShell, run:
+
+powershell
+Copy
+Edit
+wsl -d Ubuntu -u newusername
+To make it permanent:
+
+powershell
+Copy
+Edit
+ubuntu config --default-user newusername
+👨‍💻 6. View Current User Info
+bash
+Copy
+Edit
+id
+Shows UID, GID, and groups.
+
+🔐 1. Give a User sudo (Admin) Rights
+If you created a new user (e.g., newuser) and want to give them sudo permissions:
+
+✅ Add to sudo group:
+bash
+Copy
+Edit
+sudo usermod -aG sudo newuser
+Now newuser can use sudo for administrative commands.
+
+To verify:
+
+bash
+Copy
+Edit
+groups newuser
+You should see sudo in the list.
+
+🧑‍💻 2. Auto-Login to a Specific User When Opening WSL
+By default, WSL logs in as the user who installed it. To change this:
+
+✅ From PowerShell:
+powershell
+Copy
+Edit
+wsl -d Ubuntu -u newuser
+This opens WSL with newuser.
+
+To make this default permanently:
+
+powershell
+Copy
+Edit
+ubuntu config --default-user newuser
+If you're using Ubuntu 22.04, the command may be:
+
+powershell
+Copy
+Edit
+ubuntu2204 config --default-user newuser
+You can check with:
+
+powershell
+Copy
+Edit
+wsl --list --verbose
+🛑 3. Disable Login for a User
+If you want to prevent a user from logging in (without deleting them):
+
+bash
+Copy
+Edit
+sudo usermod -L username     # Lock account
+To unlock:
+
+bash
+Copy
+Edit
+sudo usermod -U username
+🧼 4. Delete User Completely
+Delete user and their home directory:
+
+bash
+Copy
+Edit
+sudo deluser --remove-home username
+
+🧱 1. Basics
+What is Linux? (Kernel vs. OS)
+
+Linux distributions (Ubuntu, Debian, Arch, etc.)
+
+File system structure (/etc, /home, /bin, /usr, etc.)
+
+Basic shell (bash, zsh)
+
+How to open and use a terminal
+
+💻 2. Essential Commands
+Navigation: ls, cd, pwd, find
+
+File operations: cp, mv, rm, mkdir, touch
+
+Text operations: cat, less, head, tail, grep
+
+Permissions: chmod, chown, umask
+
+Package managers: apt, dnf, yum, pacman
+
+🧑‍💻 3. User & Group Management
+Add/remove users: adduser, deluser
+
+Manage permissions and groups
+
+sudo and root access
+
+/etc/passwd, /etc/shadow, /etc/group
+
+🔁 4. Process Management
+See running processes: ps, top, htop
+
+Kill or control processes: kill, nice, renice, bg, fg
+
+Service management: systemctl, service
+
+🧰 5. System Tools
+Disk usage: df, du
+
+Monitoring: top, uptime, free, vmstat
+
+Networking: ping, ip, netstat, ss, traceroute
+
+Logs: /var/log/syslog, /var/log/dmesg
+
+🗃 6. File Editing
+Editors: nano, vim, vi
+
+Redirection and piping: >, >>, |, tee
+
+Searching inside files: grep, sed, awk
+
+🔐 7. Security & Permissions
+File permissions (rwx)
+
+Users and groups
+
+sudo, su, root safety
+
+Firewall basics: ufw, iptables
+
+📦 8. Package Management
+apt (Ubuntu/Debian): install, remove, update software
+
+.deb files
+
+Build from source (./configure && make && make install)
+
+🌐 9. Networking
+Assigning IPs
+
+Configuring interfaces
+
+Hosts, DNS, and DHCP
+
+SSH server/client usage
+
+📜 10. Shell Scripting
+Write basic scripts: .sh files
+
+Variables, loops, conditionals
+
+Automate tasks
+
+🐧 11. Advanced Topics
+cron jobs (task scheduling)
+
+systemd and services
+
+Mounting drives and partitions
+
+Bash vs. Zsh vs. Fish shells
+
+Linux kernel and init system
+
+🔧 12. Troubleshooting
+Boot issues
+
+System logs
+
+Permissions errors
+
+File system repair
+
+🚀 Next Step
+Let’s get started. Do you want to begin with:
+
+Linux File System and Navigation
+
+Basic Commands
+
+User Management
+
+Scripting
+
+Or something else specific?
+
+You tell me your pace — I’ll guide you like a full course.
+
+
+
+
+
+
+
+
+You said:
+yes
+
+
+ChatGPT said:
+Great! Let's start from the beginning and build a solid foundation. We’ll cover Linux in logical stages — and you can try commands directly in your WSL Ubuntu terminal.
+
+🧭 Stage 1: Linux File System & Navigation
+Linux has a different structure than Windows. Here's what you need to know:
+
+📁 1. Linux Directory Structure (Think of this as “C:\” in Windows)
+Folder	Purpose
+/	Root directory (everything starts here)
+/home	Personal folders (/home/junaid)
+/etc	System config files (like .ini or .conf)
+/bin	Essential command binaries (ls, cp, etc.)
+/usr	Installed software
+/var	Logs and temporary data
+/tmp	Temporary files
+/root	Home for root user
+/mnt/c/	Your Windows C:\ drive (only in WSL)
+
+🧭 2. Basic Navigation Commands
+bash
+Copy
+Edit
+pwd                  # Print working directory
+ls                   # List files
+ls -l                # Long listing
+ls -a                # Include hidden files
+cd /etc              # Go to /etc
+cd ~                 # Go to home directory
+cd ..                # Move one directory up
+Try:
+
+bash
+Copy
+Edit
+cd /home
+ls
+cd junaid
+pwd
+📂 3. Create & Manage Files/Folders
+bash
+Copy
+Edit
+mkdir testdir                # Create a folder
+cd testdir
+touch file1.txt              # Create an empty file
+echo "Hello World" > file2.txt  # Create file with text
+cat file2.txt                # Read the file
+rm file1.txt                 # Delete file
+rmdir testdir                # Remove folder (only if empty)
+🧹 4. Clear Terminal and Get Help
+bash
+Copy
+Edit
+clear                       # Clear screen
+man ls                      # Manual for 'ls'
+ls --help                   # Help for 'ls'
+Press q to quit the manual viewer.
+
+✅ Try this short task:
+In your WSL terminal:
+
+bash
+Copy
+Edit
+cd ~
+mkdir linux_practice
+cd linux_practice
+touch hello.txt
+echo "I am learning Linux!" > hello.txt
+cat hello.txt
+Let me know once you're done ✅ and we’ll go to Stage 2: Essential Commands & File Operations.
+
+Or ask any doubt from Stage 1!
+
+
+
+
+
+
+
+
+
+
+Tools
+
+
+
+
+
+
+
+
+
+

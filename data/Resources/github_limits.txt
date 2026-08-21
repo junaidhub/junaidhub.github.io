@@ -1,0 +1,68 @@
+GitHub Limitations — quick reference for InstantShare and similar tools
+========================================================================
+
+HARD LIMITS (upload will be rejected)
+-------------------------------------
+- Max file size via Contents API .......... 100 MB
+- Max file size on GitHub (any path) ...... 100 MB (without Git LFS)
+- Max repo size (soft warning) ............ 1 GB
+- Max repo size (hard cap) ................ 5 GB
+
+
+RATE LIMITS
+-----------
+- Authenticated REST API .................. 5,000 requests / hour per token
+    InstantShare uses ~4 calls per upload (sha lookup + file PUT +
+    index GET + index PUT), so ~1,250 uploads / hour max.
+- Secondary rate limit .................... triggers on bursty / concurrent
+    writes to the same repo. 403 "exceeded a secondary rate limit".
+- Anonymous API ........................... 60 requests / hour per IP
+
+
+GITHUB PAGES LIMITS (junaidhub.github.io)
+-----------------------------------------
+- Max site size ........................... 1 GB
+- Bandwidth ............................... 100 GB / month (soft)
+- Builds .................................. 10 / hour, 10-minute timeout
+- Cache ................................... uploads may take a few minutes
+    to appear on the public web URL even though they're in the repo
+    immediately.
+
+
+BEHAVIORS TO KNOW
+-----------------
+1.  Every upload = a real commit. Repo history grows forever.
+2.  Deleting a file does NOT actually delete it. The old content stays
+    in git history forever. raw.githubusercontent.com/<owner>/<repo>/<old-sha>/<path>
+    keeps serving the previous version. SENSITIVE DATA UPLOADED ONCE
+    IS EFFECTIVELY PERMANENT.
+3.  Concurrent uploads can collide. Second writer to files.json may get
+    409 Conflict due to SHA mismatch. The file itself still uploads,
+    just the index won't reflect both. Re-run generate_files_json.py
+    to recover.
+4.  Each commit shows up on your public profile activity graph.
+5.  Classic PATs expire on the date you picked (30/60/90 days...).
+    All API calls return 401 forever after expiry until you regenerate
+    and rebuild the apps.
+6.  Public repo = files are public. raw.githubusercontent.com serves
+    them with no auth. You CANNOT upload a "private" file to a public
+    repo.
+7.  No rename / move via the Contents API. Only create / update / delete.
+    To rename, delete + re-upload (= 2 commits, and old content stays
+    in history).
+8.  No file metadata (tags, descriptions, properties). Only the
+    filename + path are stored. Use a sidecar JSON like files.json if
+    you need metadata.
+
+
+GOOD FOR vs BAD FOR
+-------------------
+Good for:  photos, documents, configs, small datasets, code snippets,
+           anything under 100 MB at low frequency.
+
+Bad for:   video files, big backups, anything you might want to truly
+           delete later, anything secret, anything high-frequency.
+
+If a use case hits the "bad for" list, the right answer is a real
+object store (S3, Cloudflare R2, Backblaze B2), not fighting GitHub's
+limits.
