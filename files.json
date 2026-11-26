@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-26T15:59:37",
+  "generated_at": "2026-11-26T16:02:06",
   "root": "data",
-  "total_folders": 4,
-  "total_files": 29,
-  "total_size": 11807458,
+  "total_folders": 5,
+  "total_files": 30,
+  "total_size": 11823943,
   "total_size_human": "11.3 MB",
   "folders": [
     {
@@ -271,6 +271,23 @@
           "size": 4825535,
           "size_human": "4.6 MB",
           "updated": "2026-11-26T15:57:28"
+        }
+      ]
+    },
+    {
+      "folder": "Shared",
+      "file_count": 1,
+      "total_size": 16485,
+      "total_size_human": "16.1 KB",
+      "latest": "2026-11-26T15:48:48",
+      "files": [
+        {
+          "name": "FCI_Logger_Installation_Sheet.xlsx",
+          "type": "xlsx",
+          "url": "data/Shared/FCI_Logger_Installation_Sheet.xlsx",
+          "size": 16485,
+          "size_human": "16.1 KB",
+          "updated": "2026-11-26T15:48:48"
         }
       ]
     }
