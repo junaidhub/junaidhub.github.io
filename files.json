@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-26T16:02:06",
+  "generated_at": "2026-12-02T11:58:16",
   "root": "data",
   "total_folders": 5,
-  "total_files": 30,
-  "total_size": 11823943,
-  "total_size_human": "11.3 MB",
+  "total_files": 31,
+  "total_size": 15434088,
+  "total_size_human": "14.7 MB",
   "folders": [
     {
       "folder": "C and C++ Guide",
@@ -276,18 +276,26 @@
     },
     {
       "folder": "Shared",
-      "file_count": 1,
-      "total_size": 16485,
-      "total_size_human": "16.1 KB",
-      "latest": "2026-11-26T15:48:48",
+      "file_count": 2,
+      "total_size": 3626630,
+      "total_size_human": "3.5 MB",
+      "latest": "2026-11-28T12:08:07",
       "files": [
         {
           "name": "FCI_Logger_Installation_Sheet.xlsx",
           "type": "xlsx",
           "url": "data/Shared/FCI_Logger_Installation_Sheet.xlsx",
-          "size": 16485,
-          "size_human": "16.1 KB",
-          "updated": "2026-11-26T15:48:48"
+          "size": 12182,
+          "size_human": "11.9 KB",
+          "updated": "2026-11-28T12:08:07"
+        },
+        {
+          "name": "SeNSE_Grain_Logger_labels_A4.pdf",
+          "type": "pdf",
+          "url": "data/Shared/SeNSE_Grain_Logger_labels_A4.pdf",
+          "size": 3614448,
+          "size_human": "3.4 MB",
+          "updated": "2026-11-26T18:42:43"
         }
       ]
     }
